@@ -1,3 +1,5 @@
+/Recursos: tileset, pds y escenario en resolución original
+
 # Escenario 2D Pixel Art — Ciudad Cyberpunk Nocturna
 
 Escenario original en **pixel art** para un videojuego 2D de scroll lateral desarrollado e integrado en **Unity 6 (URP 2D)**. El proyecto plantea un recorrido urbano nocturno con estética **cyberpunk / synthwave**, organizado por planos de profundidad, elementos decorativos integrados, puntos de referencia claros y un personaje jugable como escala.
